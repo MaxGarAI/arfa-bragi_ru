@@ -62,9 +62,15 @@ h2{font-size:clamp(2.6rem,3.95vw,4.8rem);font-weight:600;letter-spacing:.028em}
 article{border:1px solid var(--line);background:#181815}
 article img{aspect-ratio:1.09;object-fit:cover}
 article>div{padding:clamp(17px,1.65vw,34px);display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}
-h3{font-size:clamp(1.24rem,1.94vw,2.2rem);font-weight:500;letter-spacing:.02em}
+.motto{font:500 clamp(1.3rem,2.15vw,2.5rem)/1.25 var(--display);letter-spacing:.065em;text-transform:uppercase;color:#f2bd72;margin-bottom:10px;text-shadow:0 2px 6px #000}
+article h3{grid-column:1/-1;width:100%;aspect-ratio:8;background:left center/contain no-repeat;overflow:hidden;text-indent:-200%;white-space:nowrap;margin-bottom:4px}
+.sun{background-image:url(assets/sun-title.png)}
+.swords{background-image:url(assets/swords-title.png)}
+.tinder{background-image:url(assets/tinder-title.png)}
+@media(forced-colors:active){article h3{background:none;text-indent:0;aspect-ratio:auto;white-space:normal}}
+article p{grid-column:1/-1;border-top:1px solid var(--line);margin-top:7px;padding-top:14px;color:var(--muted);font-size:clamp(.97rem,1.1vw,1.2rem);line-height:1.6}
 article span{color:var(--muted);font-size:1rem}
-strong{grid-area:1/2/3/3;color:var(--gold);font-size:clamp(1.45rem,2vw,2.25rem);font-weight:500;white-space:nowrap}
+strong{grid-area:2/2;color:var(--gold);font-size:clamp(1.45rem,2vw,2.25rem);font-weight:500;white-space:nowrap}
 small{font-size:.68em;text-transform:lowercase}
 .split{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:7%;padding-block:clamp(75px,7vw,134px)}
 .panel{position:relative;isolation:isolate;background:#1a1814;border-block:1px solid var(--line)}
@@ -106,8 +112,6 @@ dialog .btn{width:100%;font-size:1.25rem}
   h1{width:50vw}
   .split{gap:5%}
   article>div{grid-template-columns:1fr auto}
-  h3{grid-column:span 2;font-size:1.6rem}
-  strong{grid-area:2/2}
 }
 @media(max-width:930px){
   :root{--head:76px}
@@ -132,7 +136,6 @@ dialog .btn{width:100%;font-size:1.25rem}
   .split{grid-template-columns:1fr 1fr}
   .photos img,.street{aspect-ratio:.86}
   .catalog{gap:12px}
-  h3{font-size:1.35rem}
   article span{font-size:.95rem}
   article>div{padding:14px}
   .gallery{grid-template-columns:1fr}
@@ -163,8 +166,6 @@ dialog .btn{width:100%;font-size:1.25rem}
   .catalog,.split{grid-template-columns:1fr;gap:28px;max-width:500px}
   .catalog{margin:auto}
   article>div{padding:18px 20px}
-  h3{font-size:clamp(1.35rem,5vw,1.65rem);grid-column:auto}
-  strong{grid-area:1/2/3/3}
   .photos img,.street{aspect-ratio:1.45}
   .story{gap:10px}
   .gallery{grid-template-columns:36% auto;gap:8px}
@@ -189,8 +190,6 @@ dialog .btn{width:100%;font-size:1.25rem}
   .details{flex-direction:column;gap:8px}
   .details span{margin:0;padding:0;border:0}
   .ornament:before,.ornament:after{width:1.2em}
-  h3{grid-column:span 2}
-  strong{grid-area:2/2}
   .btn{padding-inline:1em}
 }
 :is(.catalog,.gallery,.photos) img,.street{

@@ -8,7 +8,7 @@
   <meta name="description" content="Три сорта крафтового пива из Майкопа. Живые и варёные раки на заказ. Крог «Арфа Браги», ул. Победа, 171. С 11:00 до 20:00.">
   <link rel="icon" href="assets/icon.png">
   <link rel="preload" href="assets/mountains.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -35,6 +35,7 @@
   <div class="wrap intro">
     <img class="runes" src="assets/runes.svg" alt="">
     <h1><img src="assets/name.svg" alt="Арфа Браги"></h1>
+    <div class="motto">Возвращайся с победой</div>
     <p>Крафтовая пивоварня в&nbsp;предгорьях Кавказа</p>
     <div class="actions">
       <a class="btn primary" href="#beer"><svg><use href="#mug"/></svg>Наше пиво</a>
@@ -52,15 +53,21 @@
   <div class="catalog">
     <article>
       <img src="assets/sun.webp" alt="Бокал золотистого пива у огня" width="720" height="720">
-      <div><h3>Солнце домов</h3><span>Классическое</span><strong>145 ₽<small>/л</small></strong></div>
+      <div><h3 class="sun">Солнце домов</h3><span>Классическое</span><strong>145 ₽<small>/л</small></strong>
+        <p>Село солнце за хребет — второе взошло в&nbsp;очаге. Золотом легло на дубовый стол, зажглось в&nbsp;бокале.</p>
+      </div>
     </article>
     <article>
       <img src="assets/swords.webp" alt="Пшеничное пиво на фоне щита викинга" width="720" height="720">
-      <div><h3>Берег мечей</h3><span>Пшеничное</span><strong>155 ₽<small>/л</small></strong></div>
+      <div><h3 class="swords">Берег мечей</h3><span>Пшеничное</span><strong>155 ₽<small>/л</small></strong>
+        <p>У моря берег — скалы, у&nbsp;меча — круглый щит. Стих звон железа. Теперь за щитом шумит золотая пшеница.</p>
+      </div>
     </article>
     <article>
-      <img src="assets/tinder.webp" alt="Карамельное пиво на фоне гор" width="720" height="720">
-      <div><h3>Волшебный трут</h3><span>Карамельное</span><strong>165 ₽<small>/л</small></strong></div>
+      <img src="assets/tinder.webp?v=3" alt="Бокал карамельного пива и тролль в синем тумане над горами" width="720" height="720">
+      <div><h3 class="tinder">Волшебный трут</h3><span>Карамельное</span><strong>165 ₽<small>/л</small></strong>
+        <p>В синей мгле над перевалом тролль ударил кремнем о&nbsp;камень. Трут поймал искру, а&nbsp;солод — её карамельный жар.</p>
+      </div>
     </article>
   </div>
 </section>
@@ -84,8 +91,9 @@
 <section class="wrap split story" id="brewery">
   <div class="copy">
     <h2>О пивоварне</h2>
-    <p>Мы варим пиво в Майкопе, у подножия Кавказа. А&nbsp;название для пивоварни нашли в&nbsp;скандинавских сказаниях. Браги — бог поэзии, и&nbsp;на нашем знаке его лицо сплетается со&nbsp;струнами арфы.</p>
-    <p>За качество каждого сорта отвечаем сами. Выбираем натуральные ингредиенты и&nbsp;следим за вкусом каждой партии от варки до&nbsp;розлива.</p>
+    <p>В «Младшей Эдде» за пиршественным столом сидят двое. Эгир, хозяин моря, задаёт вопросы. Браги, бог поэзии, отвечает сказаниями. Так за долгой беседой открываются тайны языка скальдов.</p>
+    <p>А если бы Браги пришёл в&nbsp;Майкоп? Первой струной его арфы стала бы река Белая, второй — ветер в&nbsp;буковых кронах. Третья зазвенела бы здесь, в&nbsp;нашем кроге, когда у&nbsp;дверей окликнут по имени старого друга.</p>
+    <p>У подножия Кавказа мы варим три сорта пива. Для каждого подбираем натуральные ингредиенты и&nbsp;проверяем вкус каждой партии от&nbsp;варки до&nbsp;розлива.</p>
   </div>
   <div class="gallery">
     <img src="assets/brewery.webp" loading="lazy" alt="Оборудование пивоварни">
@@ -97,6 +105,7 @@
   <img class="street" src="assets/street.webp" loading="lazy" alt="Фасад с вывеской «Арфа Браги» на улице Победа">
   <div class="copy">
     <h2>Наш крог</h2>
+    <p>С гор ли спускаешься, с&nbsp;работы ли идёшь — у&nbsp;каждого своя вершина. Возвращайся с&nbsp;победой. Мы на&nbsp;Победе, 171.</p>
     <address>
       <a class="map" href="https://yandex.ru/maps/?text=Майкоп%2C%20улица%20Победы%2C%20171" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Майкоп, ул. Победа, 171</a>
       <span><svg><use href="#clock"/></svg>С 11:00 до 20:00</span>
