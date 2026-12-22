@@ -2,26 +2,23 @@
   --text: Manrope, Arial, sans-serif;
 }
 
-body, h2, footer .brand, .copy .btn, dialog .btn, .choices button, .refrain {
+body, .copy .btn, dialog .btn, .choices button, .refrain {
   font-family: var(--text);
   text-transform: none;
   letter-spacing: normal;
 }
 
 body { font-weight: 450; }
-.hero, article span { font-family: var(--display); font-weight: 500; letter-spacing: .015em; }
-h2 { font-size: clamp(2rem, 3.3vw, 4rem); font-weight: 750; mask: none; }
-footer .brand, .copy .btn, dialog .btn { font-weight: 750; }
+.hero, article span, address, dialog a[href^="tel:"] { font-family: var(--display); font-weight: 500; letter-spacing: .015em; }
+.copy .btn, dialog .btn { font-weight: 750; }
 .choices button, .refrain { font-weight: 650; }
 .phone { white-space: nowrap; }
 .copy p, dialog p { font-size: clamp(1rem, 1.18vw, 1.25rem); line-height: 1.7; }
 article p { font-size: clamp(1rem, 1.1vw, 1.2rem); }
 article span { font-size: clamp(1rem, 5.4cqi, 1.4rem); }
 article strong { font-size: clamp(1.3rem, 8cqi, 2.25rem); }
-address { font-size: clamp(1rem, 1.3vw, 1.45rem); }
 .btn { max-width: 100%; }
 
 @media (max-width: 760px) {
-  h2 { font-size: clamp(1.55rem, 7vw, 2.4rem); }
   dialog .btn { font-size: 1rem; }
 }
