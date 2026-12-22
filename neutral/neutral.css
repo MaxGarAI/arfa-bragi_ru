@@ -1,0 +1,38 @@
+:root {
+  --text: Manrope, Arial, sans-serif;
+}
+
+body, nav, .brand, .phone, .motto, .btn, .choices button, strong, .refrain {
+  font-family: var(--text);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+body { font-weight: 450; }
+.brand, .btn, strong { font-weight: 750; }
+.brand { line-height: 1.15; }
+.phone, nav, .choices button { font-weight: 650; }
+.phone { white-space: nowrap; }
+.motto, .refrain { font-weight: 650; }
+.motto { font-size: clamp(1.35rem, 2.25vw, 2.55rem); }
+.copy p, dialog p { font-size: clamp(1rem, 1.18vw, 1.25rem); line-height: 1.7; }
+article p { font-size: clamp(1rem, 1.1vw, 1.2rem); }
+article span { font-size: clamp(.9rem, 4.7cqi, 1.1rem); }
+article strong { font-size: clamp(1.15rem, 7cqi, 2rem); }
+article small { font-weight: 500; }
+address { font-size: clamp(1rem, 1.3vw, 1.45rem); }
+.btn { max-width: 100%; }
+
+@media (max-width: 930px) {
+  .details { font-size: .88rem; }
+}
+@media (max-width: 760px) {
+  .motto { font-size: clamp(1.15rem, 5.3vw, 1.7rem); }
+  .intro p { font-size: 1rem; }
+  .brand { font-size: .92rem; }
+  .phone { font-size: clamp(.78rem, 3.8vw, 1rem); }
+  .details { flex-direction: column; }
+  .details span { border: 0; padding: 0; margin: 0; }
+  .actions .btn { font-size: clamp(.8rem, 3.7vw, 1rem); }
+  dialog .btn { font-size: 1rem; }
+}
