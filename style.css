@@ -1,4 +1,4 @@
-@font-face{font-family:Bragi;src:url(assets/bragi.woff) format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:Bragi;src:url(assets/bragi.woff?v=8) format('woff');font-weight:100 900;font-display:swap}
 @font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(assets/manrope-latin.woff2) format('woff2');}
 @font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(assets/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0400-045F,U+2116;}
 @font-face{font-family:Oswald;font-weight:200 700;font-display:swap;src:url(assets/oswald-latin.woff2) format('woff2');}
@@ -64,11 +64,8 @@ article{border:1px solid var(--line);background:#181815}
 article img{aspect-ratio:1.09;object-fit:cover}
 article>div{padding:clamp(17px,1.65vw,34px);display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}
 .motto{font:500 clamp(1.36rem,2.55vw,2.95rem)/1.25 var(--display);letter-spacing:.065em;text-transform:uppercase;color:#f2bd72;margin-bottom:10px;text-shadow:0 2px 6px #000}
-article h3{grid-column:1/-1;width:100%;aspect-ratio:8;background:left center/contain no-repeat;overflow:hidden;text-indent:-200%;white-space:nowrap;margin-bottom:4px}
-.sun{background-image:url(assets/sun-title.png)}
-.swords{background-image:url(assets/swords-title.png)}
-.tinder{background-image:url(assets/tinder-title.png)}
-@media(forced-colors:active){article h3{background:none;text-indent:0;aspect-ratio:auto;white-space:normal}}
+article>div{container-type:inline-size}
+article h3{grid-column:1/-1;font-size:clamp(1rem,2vw,2.4rem);font-size:11.2cqi;letter-spacing:.018em;font-weight:400;margin-bottom:4px}
 article p{grid-column:1/-1;border-top:1px solid var(--line);margin-top:7px;padding-top:14px;color:var(--muted);font-size:clamp(1.08rem,1.24vw,1.36rem);line-height:1.6}
 article span{color:var(--muted);font-size:1rem}
 strong{grid-area:2/2;color:var(--gold);font-size:clamp(1.45rem,2vw,2.25rem);font-weight:500;white-space:nowrap}
@@ -211,6 +208,7 @@ img.photo-pressed{
   html{scroll-behavior:auto}
   *{transition:none!important}
 }
+body,button,h1,.motto{font-kerning:normal}
 body{font-synthesis:none;letter-spacing:.015em}
 .refrain{display:block;color:#f2bd72;text-transform:uppercase;font-size:1.13em;margin:.45em 0}
 .motto{letter-spacing:.035em}
@@ -229,4 +227,4 @@ body{font-synthesis:none;letter-spacing:.015em}
   dialog{padding-inline:18px}
   dialog h2{font-size:1.65rem}
 }
-@media(max-width:390px){.details{flex-direction:column}.details span{margin:0;padding:0;border:0}}
+@media(max-width:435px){.details{flex-direction:column}.details span{margin:0;padding:0;border:0}}
